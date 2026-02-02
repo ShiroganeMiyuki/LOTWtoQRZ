@@ -1,0 +1,7 @@
+{
+    "USERNAME": "BGXXXX", #你的呼号（qrz账户）
+    "PASSWORD": "123455678",  #qrz账户密码
+    "SECRET": "12345678", #qrzTOTP密钥
+    "BID": "111111", #qrz日志本id
+    "LOTW_PW": "12345678" #LOTW登录密码
+}
